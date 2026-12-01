@@ -1,0 +1,10 @@
+# Never commit game data: ROMs, extracted or converted audio, backups.
+*.nds
+*.gba
+*.sdat
+*.swar
+*.swav
+*.wav
+*.ogg
+*.mp3
+MonMMO-cries-backup/
